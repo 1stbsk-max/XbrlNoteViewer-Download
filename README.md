@@ -9,7 +9,7 @@ DART에 공시된 XBRL 재무제표와 주석을 감사보고서 원문과 나�
 
 | 항목 | 위치 |
 |---|---|
-| 프로그램(압축 파일) | [최신 배포 페이지](../../releases/latest)의 `XbrlNoteViewer-0.1.0-beta.zip` |
+| 설치 파일(압축 파일) | [최신 배포 페이지](../../releases/latest)의 `XbrlNoteViewer-Setup-0.1.0-beta.zip` |
 | 시연 영상(1분 11초) | [최신 배포 페이지](../../releases/latest)의 `XbrlNoteViewer-Demo.mp4` |
 
 무료로 사용할 수 있으며, 회원 가입이나 사용권 등록이 필요하지 않습니다.
@@ -57,21 +57,23 @@ DART에 공시된 XBRL 재무제표와 주석을 감사보고서 원문과 나�
 - 내보낸 파일(`.xlsx`)을 열려면 Microsoft Excel이 필요합니다.
 - 인터넷 연결이 필요하지 않으며, 프로그램은 외부로 자료를 전송하지 않습니다.
 
-## 사용 방법
+## 설치
 
-1. 압축 파일을 내려받아 원하는 폴더에 풉니다.
-2. 푼 폴더의 `XbrlNoteViewer.exe`를 실행합니다. 설치 과정이 없으며 관리자 권한이 필요하지 않습니다.
-3. 「Windows의 PC 보호」 화면이 표시되면 「추가 정보」를 선택한 후 「실행」을 선택합니다. 프로그램은 자체 서명 인증서(XBRL Note Viewer Beta)로 서명되어 있어, Windows가 게시자를 확인할 수 없는 경우 표시되는 화면입니다.
+1. 압축 파일을 내려받아 풉니다.
+2. `XbrlNoteViewer-Setup.exe`를 실행합니다.
+3. 「Windows의 PC 보호」 화면이 표시되면 「추가 정보」를 선택한 후 「실행」을 선택합니다. 설치 파일은 자체 서명 인증서(XBRL Note Viewer Beta)로 서명되어 있어, Windows가 게시자를 확인할 수 없는 경우 표시되는 화면입니다.
+4. 사용 조건에 동의한 후 「설치」를 선택합니다. 현재 사용자 계정에만 설치되며 관리자 권한이 필요하지 않습니다.
+5. 시작 메뉴의 「XBRL 주석 조회 (베타)」에서 실행합니다.
 
 내려받은 파일이 원본과 같은지 확인하려면 PowerShell에서 아래 명령의 결과를 배포 페이지에 기재된 SHA-256 값과 비교하십시오.
 
 ```powershell
-Get-FileHash .\XbrlNoteViewer-0.1.0-beta.zip -Algorithm SHA256
+Get-FileHash .\XbrlNoteViewer-Setup-0.1.0-beta.zip -Algorithm SHA256
 ```
 
-## 삭제
+## 제거
 
-압축을 푼 폴더를 삭제합니다. 화면 설정이 저장된 `%LOCALAPPDATA%\XBRL Note Viewer` 폴더도 함께 삭제하면 흔적이 남지 않습니다. 내보낸 엑셀 파일은 삭제되지 않습니다.
+Windows 설정의 「설치된 앱」에서 「XBRL 주석 조회 (베타)」를 제거합니다. 프로그램과 사용자 설정이 삭제되며, 내보낸 엑셀 파일은 삭제되지 않습니다.
 
 ## 유의 사항
 
