@@ -10,6 +10,7 @@ DART에 공시된 XBRL 재무제표와 주석을 감사보고서 원문과 나�
 | 항목 | 위치 |
 |---|---|
 | 설치 파일 | [최신 배포 페이지](../../releases/latest)의 `XbrlNoteViewer-Setup-0.1.0-beta.exe` |
+| 압축 파일(설치 없이 실행) | [최신 배포 페이지](../../releases/latest)의 `XbrlNoteViewer-0.1.0-beta.zip` — 압축을 푼 후 `XbrlNoteViewer.exe`를 실행합니다. 보안 프로그램이 설치 파일의 실행을 보류하는 경우 이 파일을 사용합니다. |
 | 시연 영상(1분 11초) | [최신 배포 페이지](../../releases/latest)의 `XbrlNoteViewer-Demo.mp4` |
 
 무료로 사용할 수 있으며, 회원 가입이나 사용권 등록이 필요하지 않습니다.
